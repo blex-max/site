@@ -56,12 +56,11 @@ This one is I think the most important.
 
 ---
 
-I can't claim to know if these authors (if that is even the correct word) are being
-genuinely cynical, or if they feel this is a legitimate contribution to the academic world. I almost hope
-the former, as it's at least the less tragic option - for whatever that's worth. I also want to
-stress that I'm not suggesting if you use AI in development that you're fundamentally evil etc. Hopefully
-the specific nature of my objections makes that clear - I am referring only to those projects which
-are, clearly, 90%+ Claude (and whatever model writes the LinkedIn posts).
+I can't claim to know what motivates the authors of these AI rewrite projects. Perhaps most likely they are done in genuine good faith.
+But I almost hope they are fueled by cynicism and personal gain, as to me that is the less tragic option - for whatever that's worth.
+I also want to stress that I'm not suggesting if you use AI in development that you're fundamentally evil etc.
+Hopefully the specific nature of my objections makes that clear - I am referring only to those
+projects which are, clearly, 90%+ Claude (and whatever model writes the LinkedIn posts).
 
 Finally, and I'm entirely cribbing from [Casey Muratori](https://www.computerenhance.com/) here,
 but it bears repeating that this is not a particularly compelling or interesting test of AI's
