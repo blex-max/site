@@ -2,7 +2,7 @@
 
 Software Engineer and Interface Designer.  
 
-Mostly working on tool and algorithm development for computational genomics and medical research.
+Mostly working on tool and algorithm development for computational genomics and medical research. I don't want to post about AI as much as I do but it's inescapably topical.
 
 - GitHub: [blex-max](https://github.com/blex-max) (that's my public work, at least)
 - Email: My first name, at this domain.
