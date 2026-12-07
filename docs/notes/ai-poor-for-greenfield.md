@@ -24,7 +24,7 @@ code more appropriately. And that can be a productive combination. However witho
 to expect the AI to come up with a well-expressed solution when given a prompt that ultimately amounts to "I need extract feature X from data structures like Y", and I think this gap is not being sufficiently highlighted.
 I'm increasingly hearing the sentiment expressed that AI enables any biologist to code the tools they need.
 This is often said by those who have the preexisting skills embedded to make effective use of LLM assistance (like the great Heng Li for one - https://lh3.github.io/2026/04/17/the-ai-rewrite-dilemma).
-I think greater consideration needs to be paid to the skillset of those likely to be encouraged to use AI for greenfield research software by these statements. Otherwise I'm going to keep seeing horrendously convoluted, encapsulation-focused implementations of what could otherwise be a clear procedural algorithm - which will cost us both in performance and in maintenance burden.
+I think greater consideration needs to be paid to the skillset of those likely to be encouraged to use AI for greenfield research software by these statements. Otherwise I'm going to keep seeing horrendously convoluted, encapsulation-focused implementations of what could otherwise be a clear procedural algorithm, which will cost us both in performance and in maintenance burden. The combined skillsets of good biologists and good software engineers are essential for good research - you can't just drop one and hope for the best.
 
 ---
 

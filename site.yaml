@@ -11,7 +11,7 @@ nav:
   - title: Posts
     page: notes/_index.md
     children:
-      - title: AI is not reliable for greenfield software development
+      - title: AI is not reliable for novel scientific software
         page: notes/ai-poor-for-greenfield.md
       - title: AI as a Weapon Against You
         page: notes/ai-as-a-weapon-against-us.md
