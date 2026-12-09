@@ -1,4 +1,4 @@
-# AI is not reliable for novel scientific software
+# AI is not reliable for novel scientific software (without experienced software engineers)
 
 In a previous post I referenced the following (paraphrased) observation from Casey Muratori:  
 
